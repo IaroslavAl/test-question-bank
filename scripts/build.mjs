@@ -23,7 +23,7 @@ for (const test of catalog.tests) {
   }
   await write(path.join(ROOT, 'content', test.topic, test.id, 'README.md'), lines.join('\n') + '\n');
 }
-const index = ['# Оглавление базы знаний', '', '[Как пользоваться и обновлять](README.md)', '', 'Ответы перенесены из Excel. «Отмечено в источнике» не означает проверку актуальности.', ''];
+const index = ['# Оглавление базы знаний', '', '[Как пользоваться и обновлять](README.md)', '', 'Ответы перенесены из Excel и скриншотов. «Отмечено в источнике» не означает проверку актуальности.', ''];
 for (const [topic, title] of Object.entries(catalog.topics)) {
   const lines = [`# ${title}`, '', '[Все направления](../../CATALOG.md)', ''];
   index.push(`## [${title}](content/${topic}/README.md)`, '');

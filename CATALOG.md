@@ -2,7 +2,7 @@
 
 [Как пользоваться и обновлять](README.md)
 
-Ответы перенесены из Excel. «Отмечено в источнике» не означает проверку актуальности.
+Ответы перенесены из Excel и скриншотов. «Отмечено в источнике» не означает проверку актуальности.
 
 ## [Операционный риск](content/operational-risk/README.md)
 
@@ -49,3 +49,11 @@
 ## [Неразобранное](content/unresolved/README.md)
 
 - [Фрагменты без установленного вопроса](content/unresolved/fragments/README.md) — 1
+
+## [Работа с ИИ](content/artificial-intelligence/README.md)
+
+- [Как работать с ИИ](content/artificial-intelligence/ai-use/README.md) — 14
+
+## [Безопасная разработка](content/secure-development/README.md)
+
+- [Курс по безопасной разработке](content/secure-development/course/README.md) — 21

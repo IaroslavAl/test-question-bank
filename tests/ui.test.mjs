@@ -23,6 +23,11 @@ function createDom(html, hash = '') {
 }
 
 const html = await fs.readFile(path.join(ROOT, 'dist/index.html'), 'utf8');
+let importedImages = 0;
+for (const file of (await fs.readdir(path.join(ROOT, 'migration'))).filter(f => f.endsWith('.json'))) {
+  const manifest = JSON.parse(await fs.readFile(path.join(ROOT, 'migration', file), 'utf8'));
+  importedImages += manifest.images?.length ?? 0;
+}
 const waitInput = window => new Promise(resolve => window.setTimeout(resolve, 170));
 
 test('DOM: поиск, фильтры, пустые результаты, сброс, раскрытие, изображения и копирование без сети', async () => {
@@ -57,7 +62,7 @@ test('DOM: поиск, фильтры, пустые результаты, сбр
     document.getElementById('reset').click();
     const image = document.querySelector('.full img');
     assert(image.src.startsWith('data:image/png;base64,'));
-    assert.equal(document.querySelectorAll('.full img').length, 3);
+    assert.equal(document.querySelectorAll('.full img').length, importedImages);
     assert.equal(requests.length, 0);
     assert.deepEqual(errors, []);
   } finally { dom.window.close(); }

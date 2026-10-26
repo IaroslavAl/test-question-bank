@@ -10,7 +10,9 @@
     "physical-security": "Безопасность в Банке",
     "fire-safety": "Пожарная безопасность",
     "information-security": "Информационная безопасность",
-    "unresolved": "Неразобранное"
+    "unresolved": "Неразобранное",
+    "artificial-intelligence": "Работа с ИИ",
+    "secure-development": "Безопасная разработка"
   },
   "tests": [
     {
@@ -89,6 +91,16 @@
       "topic": "unresolved",
       "id": "fragments",
       "title": "Фрагменты без установленного вопроса"
+    },
+    {
+      "topic": "artificial-intelligence",
+      "id": "ai-use",
+      "title": "Как работать с ИИ"
+    },
+    {
+      "topic": "secure-development",
+      "id": "course",
+      "title": "Курс по безопасной разработке"
     }
   ]
 }

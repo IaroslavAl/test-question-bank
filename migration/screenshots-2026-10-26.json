@@ -1,0 +1,1528 @@
+{
+  "version": 1,
+  "type": "screenshots",
+  "source": "sources/new-tests-2026-10-26.zip",
+  "source_name": "новые тесты.zip",
+  "sha256": "329bb5224801ec42b985bf8886f2b80a8e90a4091dedf17cf99d2a231589e138",
+  "images": [
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/ai-01.png",
+      "archive_path": "Как работать с ИИ/1.png",
+      "sha256": "02d477adfff5d351f4a9324efc7d651f58f374db66aca6d173a7417eb4a525f4",
+      "record_id": "q-0236"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/ai-02.png",
+      "archive_path": "Как работать с ИИ/2.png",
+      "sha256": "0068e309f57a1ad2e31d0c8969079c6d31485cbed16ba1b8ec01b9399ec24be1",
+      "record_id": "q-0237"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/ai-03.png",
+      "archive_path": "Как работать с ИИ/3.png",
+      "sha256": "fa1e76932165287e578aff42de2fbe7c1935ee9b19ca8c9e4ab56fd4a8537d39",
+      "record_id": "q-0238"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/ai-04.png",
+      "archive_path": "Как работать с ИИ/4.png",
+      "sha256": "d03538b640b91e7cef221566bc7965cb96568cc29e7e4077f66b620c983592e9",
+      "record_id": "q-0239"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/ai-05.png",
+      "archive_path": "Как работать с ИИ/5.png",
+      "sha256": "afe4f8218121e0b50e938f1b7fa621492a0903dee123c5a3ccf86f4a9508b7bc",
+      "record_id": "q-0240"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/ai-06.png",
+      "archive_path": "Как работать с ИИ/6.png",
+      "sha256": "d7c3e615afa28eed38261e85bbc901132614b6a348f8f673f2d155291889f2bb",
+      "record_id": "q-0241"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/ai-07.png",
+      "archive_path": "Как работать с ИИ/7.png",
+      "sha256": "b4b6a1819ab654ad612b4f4ba6870e33c395e9f4081da5d72c83010925c4b065",
+      "record_id": "q-0242"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/ai-08.png",
+      "archive_path": "Как работать с ИИ/8.png",
+      "sha256": "0536f663b804865a9a04e080707a7493782fa3ee39293850b3745d75ba8c7ce7",
+      "record_id": "q-0243"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/ai-09.png",
+      "archive_path": "Как работать с ИИ/9.png",
+      "sha256": "35e9a8edda22b2c11a3311ab748f611968b642d2fed7d2de069d444082c07667",
+      "record_id": "q-0244"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/ai-10.png",
+      "archive_path": "Как работать с ИИ/10.png",
+      "sha256": "26f66fac659e81adabef9d05774b99008dc1af53ead2cefc79c9ee8cd9fd1597",
+      "record_id": "q-0245"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/ai-11.png",
+      "archive_path": "Как работать с ИИ/11.png",
+      "sha256": "529ed9d69b6512bce313225d3c33b7056eb1310e86152748876692d38aa977e3",
+      "record_id": "q-0246"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/ai-12.png",
+      "archive_path": "Как работать с ИИ/12.png",
+      "sha256": "32b9c71c7087670aa71878a3e97a7e84e8801c2f436a001cc18f237925b93738",
+      "record_id": "q-0247"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/ai-13.png",
+      "archive_path": "Как работать с ИИ/13.png",
+      "sha256": "62645a47557506ef6827f55a56a12b90dfe863f99a9f1f62976299cd13e6ec45",
+      "record_id": "q-0248"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/ai-14.png",
+      "archive_path": "Как работать с ИИ/14.png",
+      "sha256": "1690d62aae89cbc1becafa09b95d040961ba244d6b9ca77d7983b783438d448a",
+      "record_id": "q-0249"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/architecture-01.png",
+      "archive_path": "Курс по безопасной разработке/Архитектура и требования ИБ 1.png",
+      "sha256": "da184c9ca00a385cfbef7f0e013e01190c50733cb573d72bc29b6ec6371d61af",
+      "record_id": "q-0250"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/architecture-02.png",
+      "archive_path": "Курс по безопасной разработке/Архитектура и требования ИБ 2.png",
+      "sha256": "bf52212ca720a67d2c0335c6d60d17a453c685058704911347fadf2450c56d7e",
+      "record_id": "q-0251"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/architecture-03.png",
+      "archive_path": "Курс по безопасной разработке/Архитектура и требования ИБ 3.png",
+      "sha256": "c30dbe3d25899b94c57d8f171025a0c250b07d360cc2efd77df80513aab870e8",
+      "record_id": "q-0252"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/architecture-04.png",
+      "archive_path": "Курс по безопасной разработке/Архитектура и требования ИБ 4.png",
+      "sha256": "1109876efc40fe8ac9ab8cc8d39659575d860f286385064ba4260ebcb0478f65",
+      "record_id": "q-0253"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/architecture-05.png",
+      "archive_path": "Курс по безопасной разработке/Архитектура и требования ИБ 5.png",
+      "sha256": "b21ba290c082fe49ae782e6c926b1d61686f8ae540589bfb1b51f11249cefe1a",
+      "record_id": "q-0254"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/architecture-06.png",
+      "archive_path": "Курс по безопасной разработке/Архитектура и требования ИБ 6.png",
+      "sha256": "c4af32634f37ac477e650e9b98b1ab1c578cc09092d1e62ef4491409f0717f0d",
+      "record_id": "q-0255"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/architecture-07.png",
+      "archive_path": "Курс по безопасной разработке/Архитектура и требования ИБ 7.png",
+      "sha256": "c87db996ce85751a7e3ca1cb30e67ab94425f3fab0e7bc542588715c305fbc56",
+      "record_id": "q-0256"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-01.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 1.png",
+      "sha256": "a746b1b01e5ade4d04f347cbc1de66aab87055dbc0c42671d0e9a3c98cdb1eb7",
+      "record_id": "q-0257"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-02.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 2.png",
+      "sha256": "49ea96d80a87f2a41ace6244d94b879ea80b72c4a20ec0f16cb3aced5b4409de",
+      "record_id": "q-0258"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-03.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 3.png",
+      "sha256": "088e22a060bbce1eaea6169fa54420ad396115e829dac85cd6f0f4aff80ff8be",
+      "record_id": "q-0259"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-04.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 4.png",
+      "sha256": "a294df734e85d57e42706415179517fec2aea0bf9b456e7071aab7efd476a781",
+      "record_id": "q-0260"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-05.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 5.png",
+      "sha256": "82f94e35be14fde153b4ae0d058342e3c1debc84308d56ed006b8a742e26a22b",
+      "record_id": "q-0261"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-06.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 6.png",
+      "sha256": "c532e174c49edfb8021a6191519febb28c4dfe43cc2e7386357152f038c01fb8",
+      "record_id": "q-0262"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-07.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 7.png",
+      "sha256": "3d0e6f9d838094450f479c65ea0aeeabb7be47a6edd106ce70becc1fbe8e522c",
+      "record_id": "q-0263"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-08.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 8.png",
+      "sha256": "4ae784820fe1192b9735cf600c2b29cfd5c79c9dad3c6d14e9a451e54bdfb344",
+      "record_id": "q-0264"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/bug-bounty-01.png",
+      "archive_path": "Курс по безопасной разработке/Bug bounty 1.png",
+      "sha256": "8f06d6d6c5dbf340e6c512072c86dd0613432853c6264115d91cca71310ffe9a",
+      "record_id": "q-0265"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/bug-bounty-02.png",
+      "archive_path": "Курс по безопасной разработке/Bug bounty 2.png",
+      "sha256": "49943ed13ccf655c26f80c3b801c857632421a46f11eef4fff5a45d6b6c4d1c3",
+      "record_id": "q-0266"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/bug-bounty-03.png",
+      "archive_path": "Курс по безопасной разработке/Bug bounty 3.png",
+      "sha256": "fc25401587ca568dc95294bd3ca4482a326e1c483f6518c9f4ee2acc775014db",
+      "record_id": "q-0267"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/crq-01.png",
+      "archive_path": "Курс по безопасной разработке/CRQ 1.png",
+      "sha256": "1fde31199c36d6120e2df7a516a026cc42d70c61df6d236c4427b6b54ee93b9a",
+      "record_id": "q-0268"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/crq-02.png",
+      "archive_path": "Курс по безопасной разработке/CRQ 2.png",
+      "sha256": "ab79664f02867e8a77263149e48e1bfbc690b1951a3e80d72306532ee5e09cf8",
+      "record_id": "q-0269"
+    },
+    {
+      "path": "assets/screenshots/new-tests-2026-10-26/crq-03.png",
+      "archive_path": "Курс по безопасной разработке/CRQ 3.png",
+      "sha256": "956328b88fbaa530edd25190508c16b06dc71fb00304d6e8a2339e67d2bbaa9c",
+      "record_id": "q-0270"
+    }
+  ],
+  "records": [
+    {
+      "id": "q-0236",
+      "path": "content/artificial-intelligence/ai-use/q-0236.md",
+      "title": "Что из перечисленного является принципами доверенного ИИ?",
+      "mode": "multiple",
+      "selection_prompt": "Выберите несколько ответов",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/ai-01.png",
+      "archive_path": "Как работать с ИИ/1.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Человекоцентричность",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Прозрачность",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Автономность",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "Ответственность",
+          "selected": true,
+          "mark": "green"
+        }
+      ]
+    },
+    {
+      "id": "q-0237",
+      "path": "content/artificial-intelligence/ai-use/q-0237.md",
+      "title": "Какой из следующих документов устанавливает обязательные нормы для ИИ-систем в Европейском Союзе?",
+      "mode": "single",
+      "selection_prompt": "Выберите один ответ",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/ai-02.png",
+      "archive_path": "Как работать с ИИ/2.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Кодекс этики ЦБ РФ",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "GDPR",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "EU AI Act",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Политика RBI",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0238",
+      "path": "content/artificial-intelligence/ai-use/q-0238.md",
+      "title": "Что означает термин «галлюцинации» в контексте ИИ?",
+      "mode": "single",
+      "selection_prompt": "Выберите один ответ",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/ai-03.png",
+      "archive_path": "Как работать с ИИ/3.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "ИИ не может обрабатывать данные",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "ИИ генерирует ложную, но убедительную информацию",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "ИИ всегда выдаёт точные данные",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "ИИ не может взаимодействовать с пользователями",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0239",
+      "path": "content/artificial-intelligence/ai-use/q-0239.md",
+      "title": "Что означает «неправильное применение» ИИ?",
+      "mode": "single",
+      "selection_prompt": "Выберите один ответ",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/ai-04.png",
+      "archive_path": "Как работать с ИИ/4.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Использование ИИ в незаконных целях",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "Использование ИИ в обход его функционала",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "Использование ИИ по назначению, но в неподходящем контексте",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Использование ИИ без проверки",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0240",
+      "path": "content/artificial-intelligence/ai-use/q-0240.md",
+      "title": "Что означает термин «злоупотребление» ИИ?",
+      "mode": "single",
+      "selection_prompt": "Выберите один ответ",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/ai-05.png",
+      "archive_path": "Как работать с ИИ/5.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Использование ИИ в обход его задуманного функционала",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Использование ИИ по назначению, но в неподходящем контексте",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "Использование ИИ в личных целях",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "Использование ИИ для обучения сотрудников",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0241",
+      "path": "content/artificial-intelligence/ai-use/q-0241.md",
+      "title": "Какой из следующих рисков связан с возможностью утечки конфиденциальной информации при использовании ИИ?",
+      "mode": "single",
+      "selection_prompt": "Выберите один ответ",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/ai-06.png",
+      "archive_path": "Как работать с ИИ/6.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Этические риски",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "Риски ответственности",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "Риски информационной и кибербезопасности",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Риски зависимости",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0242",
+      "path": "content/artificial-intelligence/ai-use/q-0242.md",
+      "title": "Какое из следующих действий НЕ рекомендуется при использовании ИИ в банке?",
+      "mode": "single",
+      "selection_prompt": "Выберите один ответ",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/ai-07.png",
+      "archive_path": "Как работать с ИИ/7.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Использовать внутренние ИИ-сервисы",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "Передавать данные платежных карт в ИИ",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Проверять результаты работы ИИ",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "Использовать ИИ как вспомогательный инструмент",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0243",
+      "path": "content/artificial-intelligence/ai-use/q-0243.md",
+      "title": "Кто несет ответственность за неправильное применение ИИ?",
+      "mode": "single",
+      "selection_prompt": "Выберите один ответ",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/ai-08.png",
+      "archive_path": "Как работать с ИИ/8.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Поставщик ИИ-системы",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "Пользователь ИИ",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Регулятор",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "Внешний разработчик",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0244",
+      "path": "content/artificial-intelligence/ai-use/q-0244.md",
+      "title": "Какой из следующих рисков связан с использованием ИИ в процессах, где он может принимать предвзятые решения?",
+      "mode": "single",
+      "selection_prompt": "Выберите один ответ",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/ai-09.png",
+      "archive_path": "Как работать с ИИ/9.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Риск зависимости",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "Этический риск",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Риск дезинформации",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "Риск информационной безопасности",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0245",
+      "path": "content/artificial-intelligence/ai-use/q-0245.md",
+      "title": "Что из перечисленного НЕ рекомендуется делать при использовании ИИ в банке?",
+      "mode": "single",
+      "selection_prompt": "Выберите один ответ",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/ai-10.png",
+      "archive_path": "Как работать с ИИ/10.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Использовать внутренние ИИ-сервисы",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "Загружать файлы из недоверенных источников",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Проверять результаты работы ИИ",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "Повышать свою осведомленность",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0246",
+      "path": "content/artificial-intelligence/ai-use/q-0246.md",
+      "title": "Какую информацию нельзя отправлять во внешнюю LLM?",
+      "mode": "multiple",
+      "selection_prompt": "Выберите несколько ответов",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/ai-11.png",
+      "archive_path": "Как работать с ИИ/11.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Данные об операциях по счетам клиентов",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Информацию об адресах банкоматов",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "Инструкцию по настройке корпоративной почты",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Пароль от корпоративного ноутбука",
+          "selected": true,
+          "mark": "green"
+        }
+      ]
+    },
+    {
+      "id": "q-0247",
+      "path": "content/artificial-intelligence/ai-use/q-0247.md",
+      "title": "Какие решения на базе ответов внутренних ИИ-сервисов должны валидироваться человеком?",
+      "mode": "multiple",
+      "selection_prompt": "Выберите несколько ответов",
+      "source_result": "incorrect",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/ai-12.png",
+      "archive_path": "Как работать с ИИ/12.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Блокировка доступа в личный кабинет",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Перевод внутренней инструкции на другие языки",
+          "selected": true,
+          "mark": "red"
+        },
+        {
+          "number": 3,
+          "text": "Выдача кредита клиенту",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Генерация шаблона писем для клиентов",
+          "selected": true,
+          "mark": "green"
+        }
+      ]
+    },
+    {
+      "id": "q-0248",
+      "path": "content/artificial-intelligence/ai-use/q-0248.md",
+      "title": "Для чего можно использовать внешние ИИ-сервисы?",
+      "mode": "multiple",
+      "selection_prompt": "Выберите несколько ответов",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/ai-13.png",
+      "archive_path": "Как работать с ИИ/13.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Проверить текст для сайта банка на ошибки",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Составить отчет на основании данных транзакций банка",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "Разработать алгоритм скоринга клиентов",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "Узнать больше о том, что такое NPS и как он рассчитывается",
+          "selected": true,
+          "mark": "green"
+        }
+      ]
+    },
+    {
+      "id": "q-0249",
+      "path": "content/artificial-intelligence/ai-use/q-0249.md",
+      "title": "Какие кейсы могут привести к нарушению этики или законов при использовании ИИ?",
+      "mode": "single",
+      "selection_prompt": "Выберите один ответ",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/ai-14.png",
+      "archive_path": "Как работать с ИИ/14.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Создание дипфейка коллеги для розыгрыша его подчиненных",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Использование ИИ в качестве переводчика",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "Чат-бот с ИИ для поиска информации на сайте банка",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0250",
+      "path": "content/secure-development/course/q-0250.md",
+      "title": "Основная стратегическая ценность роли ISBP заключается в:",
+      "mode": "single",
+      "selection_prompt": "Выберете один вариант ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/architecture-01.png",
+      "archive_path": "Курс по безопасной разработке/Архитектура и требования ИБ 1.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Контроле всех заявок на доступы",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "Проведении пентестов и SAST/DAST сканирований",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "Обеспечении баланса между требованиями безопасности и эффективностью бизнеса",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Замене CISO в вопросах принятия рисков",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0251",
+      "path": "content/secure-development/course/q-0251.md",
+      "title": "Как найти своего ISBP?",
+      "mode": "multiple",
+      "selection_prompt": "Выберете несколько вариантов ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/architecture-02.png",
+      "archive_path": "Курс по безопасной разработке/Архитектура и требования ИБ 2.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "На странице команды на Инсайдере указан закрепленный ISBP (раздел «Ответственные за команду» → ISBP)",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Если у команды нет закрепленного ISBP (например, у функциональных команд) на Инсайдере, можно обратиться к ISBP стрима (согласно распределению по доменам)",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Пройти общий курс по ИБ, где будет указан ваш ISBP",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "Узнать своего ISBP можно также в Маттермосте – для этого в любом чате введите команду: /isbp find @username",
+          "selected": true,
+          "mark": "green"
+        }
+      ]
+    },
+    {
+      "id": "q-0252",
+      "path": "content/secure-development/course/q-0252.md",
+      "title": "Какие задачи выполняет ISBP?",
+      "mode": "multiple",
+      "selection_prompt": "Выберете несколько вариантов ответа",
+      "source_result": "not-visible",
+      "answer_status": "needs-review",
+      "image": "assets/screenshots/new-tests-2026-10-26/architecture-03.png",
+      "archive_path": "Курс по безопасной разработке/Архитектура и требования ИБ 3.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Оценивает бизнес– и ИТ– инициативы, архитектурные изменения на предмет возможных рисков ИБ, прорабатывает меры их митигации",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Рассматривает обращения (SD, CRQ, FWReq, MIM) и консультирует команды по вопросам ИБ, предлагает оптимальные решения для достижения их потребностей с учетом требований ИБ",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Анализирует риски по дефектам (CVM) команд",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Прорабатывает безопасные архитектурные паттерны для их дальнейшего переиспользования командами разработки",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 5,
+          "text": "Привлекает профильные подразделения ИБ для более детальной проработки тех или иных вопросов и проблем безопасности",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 6,
+          "text": "Участвует в создании и реализации концепций, процессов и проектов ИБ",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 7,
+          "text": "Оптимизирует взаимодействие команд и УИБ, чтобы пользователи получали качественный, удобный и быстрый сервис",
+          "selected": true,
+          "mark": "green"
+        }
+      ]
+    },
+    {
+      "id": "q-0253",
+      "path": "content/secure-development/course/q-0253.md",
+      "title": "Зачем команде привлекать ISBP?",
+      "mode": "multiple",
+      "selection_prompt": "Выберете несколько вариантов ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/architecture-04.png",
+      "archive_path": "Курс по безопасной разработке/Архитектура и требования ИБ 4.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "На старте учесть требования ИБ",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Помочь нанять нового сотрудника, отвечающего в команде за ИБ",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "Погрузить в контекст для ускорения согласования запросов",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Внедрить новые инструменты безопасности",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0254",
+      "path": "content/secure-development/course/q-0254.md",
+      "title": "В каком формате консультируют ISBP?",
+      "mode": "multiple",
+      "selection_prompt": "Выберете несколько вариантов ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/architecture-05.png",
+      "archive_path": "Курс по безопасной разработке/Архитектура и требования ИБ 5.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "По почте или в ММ",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Через заявку на портале Сервис-деска",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Поставить встречу и обсудить вопросы устно",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Только на личной встрече в офисе",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0255",
+      "path": "content/secure-development/course/q-0255.md",
+      "title": "Основная цель практики Shift Left Security:",
+      "mode": "single",
+      "selection_prompt": "Выберете один вариант ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/architecture-06.png",
+      "archive_path": "Курс по безопасной разработке/Архитектура и требования ИБ 6.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Перенос контроля на этап продакшена",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "Минимизация количества заявок",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "Сокращение Time To Market для продуктов банка",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Автоматизация CRQ",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0256",
+      "path": "content/secure-development/course/q-0256.md",
+      "title": "Практика анализа безопасности архитектуры позволяет на ранних этапах проектирования:",
+      "mode": "one-or-more",
+      "selection_prompt": "Выберете один или несколько вариантов ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/architecture-07.png",
+      "archive_path": "Курс по безопасной разработке/Архитектура и требования ИБ 7.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Предложить команде безопасные способы реализации функционала",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "Учесть в реализации общие требования ИБ",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "Создать частные модели угроз безопасности (паттерны), включая проработку компенсационных мер для защиты",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "Все вместе",
+          "selected": true,
+          "mark": "green"
+        }
+      ]
+    },
+    {
+      "id": "q-0257",
+      "path": "content/secure-development/course/q-0257.md",
+      "title": "Опишите SAST:",
+      "mode": "single",
+      "selection_prompt": "Выберете один вариант ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-01.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 1.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "SAST анализирует приложение во время его выполнения, имитируя действия злоумышленника и выявляя уязвимости на уровне сетевых запросов и взаимодействия с API",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "SAST требует развернутого окружения приложения и фокусируется на анализе входных и выходных данных через пользовательский интерфейс",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "SAST применяется исключительно после выхода продукта в продакшн и требует участия реальных пользователей для выявления уязвимостей",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "SAST выполняется без запуска приложения, анализируя исходный код, байт-код или двоичные файлы для обнаружения потенциальных уязвимостей на раннем этапе разработки",
+          "selected": true,
+          "mark": "green"
+        }
+      ]
+    },
+    {
+      "id": "q-0258",
+      "path": "content/secure-development/course/q-0258.md",
+      "title": "Какой SAST-сканер сейчас используется в банке?",
+      "mode": "single",
+      "selection_prompt": "Выберете один вариант ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-02.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 2.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Semgrep",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "appScreener",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "XSpider",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "Checkmarx",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0259",
+      "path": "content/secure-development/course/q-0259.md",
+      "title": "Выделите плюсы SAST:",
+      "mode": "multiple",
+      "selection_prompt": "Выберете несколько вариантов ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-03.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 3.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Отсутствие необходимости запускать приложения",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Интеграция статического анализа на самых ранних этапах процесса разработки",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Полное покрытие анализируемого кода",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Автоматическое исправление уязвимостей в коде",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0260",
+      "path": "content/secure-development/course/q-0260.md",
+      "title": "Что такое SCA?",
+      "mode": "single",
+      "selection_prompt": "Выберете один вариант ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-04.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 4.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "SCA отслеживает использование сторонних компонентов, библиотек и зависимостей, выявляя уязвимости, лицензионные риски и несоответствия политикам безопасности",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "SCA анализирует поведение приложения во время выполнения и выявляет попытки обхода механизмов аутентификации",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "SCA предназначен для автоматической генерации документации к исходному коду, включая список внешних библиотек",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "SCA применяется для анализа сетевого трафика приложения с целью выявления потенциальных атак типа MITM (Man-in-the-Middle)",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0261",
+      "path": "content/secure-development/course/q-0261.md",
+      "title": "Перечислите возможности для команд, которые дает расширение appsecVScode?",
+      "mode": "multiple",
+      "selection_prompt": "Выберете несколько вариантов ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-05.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 5.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Работа с дефектами SAST",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Добавление в исключения",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Автоматическое исправление дефекта через внутрибанковскую LLM",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Установка антивируса",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0262",
+      "path": "content/secure-development/course/q-0262.md",
+      "title": "Как подать заявку на AppSec Assessment?",
+      "mode": "multiple",
+      "selection_prompt": "Выберете несколько вариантов ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-06.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 6.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Портал 2000",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Через CISO",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "AppSec platform",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Через специальный шаблон на Confluence",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0263",
+      "path": "content/secure-development/course/q-0263.md",
+      "title": "Что делают в рамках AppSec Assessment?",
+      "mode": "multiple",
+      "selection_prompt": "Выберете несколько вариантов ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-07.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 7.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Ищут уязвимости в бизнес-логике предоставленной реализации",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Делают фишинговые рассылки",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "Проверяют соответствие разработанного функционала требованиям и рекомендациям по безопасности",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Ищут технические уязвимости в предоставленной реализации",
+          "selected": true,
+          "mark": "green"
+        }
+      ]
+    },
+    {
+      "id": "q-0264",
+      "path": "content/secure-development/course/q-0264.md",
+      "title": "Каков результат процесса AppSec Assessment для команд?",
+      "mode": "multiple",
+      "selection_prompt": "Выберете несколько вариантов ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/appsec-assessment-08.png",
+      "archive_path": "Курс по безопасной разработке/AppSec Assessment 8.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Отсутствие уязвимостей при реализации бизнес-логики",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Отсутствие технических уязвимостей",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Появление Security Champions в команде",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "Привлечение дополнительного бюджета на разработку сервиса",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0265",
+      "path": "content/secure-development/course/q-0265.md",
+      "title": "Опишите Bug Bounty:",
+      "mode": "single",
+      "selection_prompt": "Выберете один вариант ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/bug-bounty-01.png",
+      "archive_path": "Курс по безопасной разработке/Bug bounty 1.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Это программа вознаграждений за нахождение уязвимостей внешними доверенными исследователями кибербезопасности в предоставленном организацией наборе ресурсов, которые могут нести разрушительные последствия как для пользователей, так и для компаний",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 2,
+          "text": "Это публикация деталей найденной критической уязвимости в блоге до того, как компания ее исправила и дала разрешение",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "Это соревнования между хакерами на скорость нахождения первой попавшейся ошибки",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "Это методология создания безопасного ПО, интегрирующая меры защиты на каждом этапе разработки",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0266",
+      "path": "content/secure-development/course/q-0266.md",
+      "title": "Что из перечисленного наилучшим образом описывает DAST (Dynamic Application Security Testing) и отличает его от других видов тестирования безопасности?",
+      "mode": "single",
+      "selection_prompt": "Выберете один вариант ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/bug-bounty-02.png",
+      "archive_path": "Курс по безопасной разработке/Bug bounty 2.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "DAST анализирует исходный код приложения в статическом состоянии до запуска, выявляя уязвимости, такие как SQL-инъекции и XSS",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "DAST проводит тестирование безопасности на уровне инфраструктуры, включая сетевые сервисы и конфигурации серверов, с целью обнаружения уязвимостей",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 3,
+          "text": "DAST выполняется на работающем приложении в режиме «черного ящика», симулируя действия злоумышленника, чтобы выявить уязвимости во взаимодействии с системой в реальном времени",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "DAST использует анализ поведения пользователей в реальном времени для выявления возможных инцидентов безопасности и формирования отчётов по аномалиям",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0267",
+      "path": "content/secure-development/course/q-0267.md",
+      "title": "Выделите преимущества DAST для банка:",
+      "mode": "multiple",
+      "selection_prompt": "Выберете несколько вариантов ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/bug-bounty-03.png",
+      "archive_path": "Курс по безопасной разработке/Bug bounty 3.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Обеспечивает полное покрытие кода, включая неисполняемые участки, что позволяет обнаруживать логические ошибки на ранних этапах разработки",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "Помогает найти и устранить уязвимости раньше хакеров",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Видит то, что видят злоумышленники из интернета",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Важен для соблюдения требований регуляторов (например, требования RBI DEV-074 / RDEV-002)",
+          "selected": true,
+          "mark": "green"
+        }
+      ]
+    },
+    {
+      "id": "q-0268",
+      "path": "content/secure-development/course/q-0268.md",
+      "title": "В каких случаях AppSec может запретить CRQ?",
+      "mode": "multiple",
+      "selection_prompt": "Выберете несколько вариантов ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/crq-01.png",
+      "archive_path": "Курс по безопасной разработке/CRQ 1.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "При отсутствии регулярных отчетов в ИБ о безопасности сервиса команды",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "Обнаружены пароли в открытом виде",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Не выполнены требования по SAST и SCA",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Есть незакрытые замечания уровня High и выше",
+          "selected": true,
+          "mark": "green"
+        }
+      ]
+    },
+    {
+      "id": "q-0269",
+      "path": "content/secure-development/course/q-0269.md",
+      "title": "Какие данные обязательно нужно указывать в CRQ?",
+      "mode": "single",
+      "selection_prompt": "Выберете один вариант ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/crq-02.png",
+      "archive_path": "Курс по безопасной разработке/CRQ 2.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Планы по устранению SAST/SCA замечаний",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "Ссылка на Merge Request к данному CRQ",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Состав команды разработки",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 4,
+          "text": "Результаты BugBounty",
+          "selected": false,
+          "mark": "unmarked"
+        }
+      ]
+    },
+    {
+      "id": "q-0270",
+      "path": "content/secure-development/course/q-0270.md",
+      "title": "В чем цель Quality Gate?",
+      "mode": "multiple",
+      "selection_prompt": "Выберете несколько вариантов ответа",
+      "source_result": "correct",
+      "answer_status": "source-marked",
+      "image": "assets/screenshots/new-tests-2026-10-26/crq-03.png",
+      "archive_path": "Курс по безопасной разработке/CRQ 3.png",
+      "options": [
+        {
+          "number": 1,
+          "text": "Разобрать неточности в построении ИТ-архитектуры",
+          "selected": false,
+          "mark": "unmarked"
+        },
+        {
+          "number": 2,
+          "text": "Определить наличие уязвимостей с учетом настроек уровня угрозы (severity), которые были определены в конфигурации",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 3,
+          "text": "Гарантировать, что проект соответствует всем требованиям AppSec, прежде чем он может быть развернут или продвинут на следующие этапы",
+          "selected": true,
+          "mark": "green"
+        },
+        {
+          "number": 4,
+          "text": "Проконтролировать внедрение командой инструментов безопасной разработки",
+          "selected": true,
+          "mark": "green"
+        }
+      ]
+    }
+  ]
+}

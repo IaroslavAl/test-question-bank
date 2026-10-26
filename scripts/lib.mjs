@@ -83,7 +83,18 @@ export async function loadRecords() {
     const test = catalog.tests.find(t => t.topic === data.topic && t.id === data.test);
     if (!test || !catalog.topics[data.topic]) throw new Error(`Неизвестное направление или тест: ${name}`);
     if (path.dirname(name) !== `content/${data.topic}/${data.test}` || path.basename(name) !== `${data.id}.md`) throw new Error(`Папка/имя не соответствуют метаданным: ${name}`);
-    if (data.source !== null && (!data.source || typeof data.source.sheet !== 'string' || !Array.isArray(data.source.cells) || !data.source.cells.every(x => /^[A-Z]+\d+$/.test(x)))) throw new Error(`Некорректный источник: ${name}`);
+    if (data.source !== null) {
+      const source = data.source;
+      if (!source || typeof source !== 'object') throw new Error(`Некорректный источник: ${name}`);
+      if (source.type === 'screenshot') {
+        if (typeof source.archive_path !== 'string' || !source.archive_path.trim() || source.archive_path.startsWith('/') || source.archive_path.includes('\\') || source.archive_path.split('/').includes('..') || typeof source.image !== 'string' || !source.image.startsWith('assets/') || !/\.png$/i.test(source.image)) throw new Error(`Некорректный источник-скриншот: ${name}`);
+        await fs.access(localPath(path.join(ROOT, 'README.md'), source.image));
+      } else if (source.type !== undefined && source.type !== 'excel') {
+        throw new Error(`Неизвестный тип источника: ${name}`);
+      } else if (typeof source.sheet !== 'string' || !Array.isArray(source.cells) || !source.cells.every(x => /^[A-Z]+\d+$/.test(x))) {
+        throw new Error(`Некорректный источник Excel: ${name}`);
+      }
+    }
     if (data.source) {
       if (typeof data.source.file !== 'string' || !data.source.file.startsWith('sources/')) throw new Error(`Некорректный файл источника: ${name}`);
       await fs.access(localPath(path.join(ROOT, 'README.md'), data.source.file));
