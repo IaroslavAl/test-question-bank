@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>База ответов</title>
+  <style>/* STYLES */</style>
+</head>
+<body>
+  <div class="layout">
+    <aside>
+      <a class="brand" href="#">База ответов<span>Личная библиотека тестов</span></a>
+      <nav id="navigation" aria-label="Направления"></nav>
+      <p class="aside-note">Материалы из Excel.<br>Актуальность ответов проверяется отдельно.</p>
+    </aside>
+    <main>
+      <header><p class="eyebrow">БАЗА ЗНАНИЙ</p><h1>Найдите вопрос.<br>Ответ уже рядом.</h1><p class="intro">Введите часть вопроса или ключевые слова из ответа.</p></header>
+      <section class="controls" aria-label="Поиск и фильтры">
+        <label class="search-label" for="query">Поиск по всей базе</label>
+        <div class="search-box"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="Например, двухфакторная аутентификация" autocomplete="off"><kbd>/</kbd></div>
+        <div class="filters"><label>Направление<select id="topic"><option value="">Все направления</option></select></label><label>Тест<select id="test"><option value="">Все тесты</option></select></label><label class="checkbox"><input id="review" type="checkbox"> Требует проверки</label><button id="reset" type="button">Сбросить</button></div>
+      </section>
+      <div class="result-heading"><h2 id="result-title">Все вопросы</h2><p id="count" role="status" aria-live="polite"></p></div>
+      <div id="results"></div>
+      <div id="empty" hidden><h2>Ничего не найдено</h2><p>Попробуйте меньше слов или сбросьте фильтры.</p></div>
+      <footer>Для обновления отредактируйте Markdown и выполните <code>npm run build</code>.</footer>
+    </main>
+  </div>
+  <script id="records" type="application/json">/* DATA */</script>
+  <script>/* SEARCH */
+/* APP */</script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+{
+  "topics": {
+    "operational-risk": "Операционный риск",
+    "electrical-safety": "Электробезопасность",
+    "corporate-conduct": "Корпоративное поведение",
+    "personal-data": "Персональные данные",
+    "data-management": "Управление данными",
+    "compliance": "Комплаенс",
+    "business-continuity": "Непрерывность бизнеса",
+    "physical-security": "Безопасность в Банке",
+    "fire-safety": "Пожарная безопасность",
+    "information-security": "Информационная безопасность",
+    "unresolved": "Неразобранное"
+  },
+  "tests": [
+    {
+      "topic": "operational-risk",
+      "id": "basic",
+      "title": "Операционный риск. Базовый курс",
+      "source_sheet": "Операционный риск. Базовый курс"
+    },
+    {
+      "topic": "electrical-safety",
+      "id": "final",
+      "title": "Основы электробезопасности. Фин",
+      "source_sheet": "Основы электробезопасности. Фин"
+    },
+    {
+      "topic": "corporate-conduct",
+      "id": "basic",
+      "title": "Кодексу корпоративного поведени",
+      "source_sheet": "Кодексу корпоративного поведени"
+    },
+    {
+      "topic": "personal-data",
+      "id": "basic",
+      "title": "Обработка и защита персональных",
+      "source_sheet": "Обработка и защита персональных"
+    },
+    {
+      "topic": "data-management",
+      "id": "basic",
+      "title": "Управление данными",
+      "source_sheet": "Управление данными"
+    },
+    {
+      "topic": "compliance",
+      "id": "basic",
+      "title": "Основы комплаенс",
+      "source_sheet": "Основы комплаенс"
+    },
+    {
+      "topic": "compliance",
+      "id": "annual",
+      "title": "Основы комплаенс (ежегодный)",
+      "source_sheet": "Основы комплаенс (ежегодный)"
+    },
+    {
+      "topic": "business-continuity",
+      "id": "basic",
+      "title": "Управление непрерывностью бизне",
+      "source_sheet": "Управление непрерывностью бизне"
+    },
+    {
+      "topic": "physical-security",
+      "id": "basic",
+      "title": "Правила безопасности в Банке (ф",
+      "source_sheet": "Правила безопасности в Банке (ф"
+    },
+    {
+      "topic": "fire-safety",
+      "id": "basic",
+      "title": "Пожарная безопасность",
+      "source_sheet": "Пожарная безопасность"
+    },
+    {
+      "topic": "information-security",
+      "id": "basic",
+      "title": "Информационная безопасность",
+      "source_sheet": "Информационная безопасность"
+    },
+    {
+      "topic": "information-security",
+      "id": "annual",
+      "title": "Информационная безопасность (еж",
+      "source_sheet": "Информационная безопасность (еж"
+    },
+    {
+      "topic": "unresolved",
+      "id": "fragments",
+      "title": "Фрагменты без установленного вопроса"
+    }
+  ]
+}
